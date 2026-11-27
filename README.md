@@ -1,6 +1,5 @@
 # ecCZ870 & ecFB
 
-[![DOI](https://img.shields.io/badge/DOI-10.1021%2Facssynbio.6c00531-blue)](https://doi.org/10.1021/acssynbio.6c00531)
 
 This repository contains the code for the paper:
 
@@ -41,15 +40,6 @@ If you use ecCZ870 or ecFB in your work, please cite our paper:
 
 > Zhang, X., Mi, M., Ouyang, Z., Lin, Y., Zheng, S., 2026. Enzyme-Constrained Model ecCZ870 and ecFB Workflow Empower Rational Metabolic Engineering of *Corynebacterium glutamicum*. *ACS Synthetic Biology*. https://doi.org/10.1021/acssynbio.6c00531
 
-```bibtex
-@article{zhang2026eccz870,
-  title   = {Enzyme-Constrained Model ecCZ870 and ecFB Workflow Empower Rational Metabolic Engineering of Corynebacterium glutamicum},
-  author  = {Zhang, Xinyu and Mi, Mengjiao and Ouyang, Zhilin and Lin, Ying and Zheng, Suiping},
-  journal = {ACS Synthetic Biology},
-  year    = {2026},
-  doi     = {10.1021/acssynbio.6c00531}
-}
-```
 
 Please also cite the methods these workflows are based on:
 
