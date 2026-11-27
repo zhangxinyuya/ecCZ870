@@ -1,6 +1,5 @@
 # ecCZ870 & ecFB
 
-
 This repository contains the code for the paper:
 
 > **Enzyme-Constrained Model ecCZ870 and ecFB Workflow Empower Rational Metabolic Engineering of *Corynebacterium glutamicum***
@@ -8,7 +7,6 @@ This repository contains the code for the paper:
 > *ACS Synthetic Biology* (2026). https://doi.org/10.1021/acssynbio.6c00531
 
 <img width="2699" height="1054" alt="TOC" src="https://github.com/user-attachments/assets/ba5c89b5-215c-46ba-b870-0902b544cf79" />
-
 
 ## Contents
 
@@ -39,7 +37,6 @@ Open the Jupyter notebooks from the project root directory and run the cells in 
 If you use ecCZ870 or ecFB in your work, please cite our paper:
 
 > Zhang, X., Mi, M., Ouyang, Z., Lin, Y., Zheng, S., 2026. Enzyme-Constrained Model ecCZ870 and ecFB Workflow Empower Rational Metabolic Engineering of *Corynebacterium glutamicum*. *ACS Synthetic Biology*. https://doi.org/10.1021/acssynbio.6c00531
-
 
 Please also cite the methods these workflows are based on:
 
